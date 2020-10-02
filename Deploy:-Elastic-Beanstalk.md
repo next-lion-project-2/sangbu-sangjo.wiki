@@ -1,4 +1,4 @@
-# nginx & PM2를 이용한 EC2 배포 <br> vs Elastic Beanstalk [10월 3일 김현민]
+# nginx & PM2를 이용한 EC2 배포 <br> vs Elastic Beanstalk&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [10월 3일 김현민]
 
 ## **1. 개념 정리🧹**
 
