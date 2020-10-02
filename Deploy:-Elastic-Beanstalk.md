@@ -1,6 +1,6 @@
 # nginx & PM2를 이용한 EC2 배포 <br> vs Elastic Beanstalk
 
-## **1. 개념 정리**
+## **1. 개념 정리🧹**
 
   > - ### **nginx** <br>
 apache의 C10K 문제점을 해결하기 위해 도입된 Event-Driven 구조를 가지고 있는 **웹서버**이다. 여기서 C10K는 동접자가 1만명이 넘어갈 때의 경우를 뜻하므로, nginx가 효율성 측면에서 뛰어나다는 점을 유추할 수 있다.<br> <br>
