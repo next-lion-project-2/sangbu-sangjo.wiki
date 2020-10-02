@@ -9,8 +9,11 @@ apache의 C10K 문제점을 해결하기 위해 도입된 Event-Driven 구조를
   > - ### **PM2** <br> 
 일반적으로 Node.js 파일의 실행을 위해서는 $node [파일명]이다. 다만, 이 경우 터미널을 종료한다면 서버 역시 종료가 된다. 이를 보완하여 백그라운드에서도 실행할 수 있게끔 도와주는 패키지가 있으며 "노드 프로세스 매니징 툴"이라고도 한다. Forever, Nodemon도 여기에 속하는데 PM2는 이들의 장점을 극대화했다. 
 
-  > - EC2
-  > - Elastic Beanstalk
+  > - ### **EC2** <br>
+EC2
+
+  > - ### **Elastic Beanstalk** <br>
+EB
 
 
 ***
