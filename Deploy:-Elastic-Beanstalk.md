@@ -1,10 +1,10 @@
-### 배포하기: nginx & PM2를 이용한 EC2 배포 vs Elastic Beanstalk
-### 10월 3일 김현민 
+# nginx & PM2를 이용한 EC2 배포 vs Elastic Beanstalk
+## 10월 3일 김현민 
 
 ***
 
-### **1. 개념 정리**
-  - **nginx** <br>
+## **1. 개념 정리**
+  - ### **nginx** <br>
   apache의 C10K 문제점을 해결하기 위해 도입된 Event-Driven 구조를 가지고 있는 **웹서버**이다. 여기서 C10K는 동접자가 1만명이 넘어갈 때의 경우를 뜻하므로, nginx가 효율성 측면에서 뛰어나다는 점을 유추할 수 있다.<br>
   실제로, apache는 클라이언트의 요청마다 process나 thread를 생성하는 구조이며 각 처리가 완료될 때까지 대기 상태를 유지한다. 반면에, nginx는 고정된 process를 생성하여 그 내부에서 _비동기 방식으로 task를 처리하므로 흐름이 끊기지 않는다._ 이것이 바로 Event-Driven 구조를 뜻한다. 
  
