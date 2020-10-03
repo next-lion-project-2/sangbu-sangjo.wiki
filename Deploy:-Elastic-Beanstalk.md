@@ -14,8 +14,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Amazon Elastic Compute Cloud. AWS의 대표적인 서비스로, **_독립된 가상의 컴퓨터를 임대해준다._** 사용자가 아마존 머신 이미지(AMI)로 부팅하여 "인스턴스"라 불리는 가상 머신을 통해 원하는 서비스를 스케일링이 가능하게끔 제공한다. 자율적으로 서버의 실행 및 종료를 제어할 수 있으며 비용 역시 실행된 시간을 기준으로 지불되기에 "Elastic"이라는 단어가 붙는다. 
 
   > - ### **Elastic Beanstalk** <br>
-  >  > AWS Elastic Beanstalk는 Start-up의 시간과 돈을 절약할 수 있는 플랫폼.
-  >  > 코드를 업로드하기만 하면 Elastic Beanstalk가 용량 프로비저닝, 로드 밸런싱, 자동 크기 조정부터 시작하여 애플리케이션 상태 모니터링에 이르기까지 배포를 자동으로 처리합니다. 이 뿐만 아니라 애플리케이션을 실행하는 데 필요한 AWS 리소스를 완벽하게 제어할 수 있으며 언제든지 기본 리소스에 액세스할 수 있습니다.
+  >  > AWS Elastic Beanstalk는 Start-up의 시간과 돈을 절약할 수 있는 플랫폼. <br>
+  >  > 코드를 업로드하기만 하면 Elastic Beanstalk가 용량 프로비저닝, 로드 밸런싱, 자동 크기 조정부터 시작하여 애플리케이션 상태 모니터링에 이르기까지 배포를 자동으로 처리합니다. 이 뿐만 아니라 애플리케이션을 실행하는 데 필요한 AWS 리소스를 완벽하게 제어할 수 있으며 언제든지 기본 리소스에 액세스할 수 있습니다. <br>
   >  > 추가 비용 없이 애플리케이션을 저장 및 실행하는 데 필요한 AWS 리소스에 대해서만 요금을 지불하면 됩니다.
 
 
@@ -24,4 +24,5 @@
   - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
   - https://blog.outsider.ne.kr/1197 <br>
   - https://goddaehee.tistory.com/179 <br> 
+  - https://www.bespinglobal.com/introduction-aws-beanstalk/ <br>
   - 
