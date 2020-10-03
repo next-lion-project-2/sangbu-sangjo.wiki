@@ -34,6 +34,9 @@
   > - ### **Beanstalk의 구성** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;어플리케이션(Application) + 환경(Environment)으로 구성, 어플리케이션을 만들고 하위에 환경을 구성한다. 
 
+  > - ### **배포과정** <br>
+  >  > - eb init
+
 ***
 참고
   - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
