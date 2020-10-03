@@ -11,13 +11,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;실행된 프로세스 목록과 함께 현재 해당 프로세스의 상태와 실행된 시간 및 재시작 횟수 등을 파악할 수 있다. 또한, 디버깅이나 업데이트를 위해 서비스를 잠시 중단한 경우에도 PM2를 이용해 효율적으로 관리할 수 있다. 그 밖에 로그 확인, 클러스터 모드 실행, 모니터링도 가능하다.
 
   > - ### **EC2** <br>
-EC2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Amazon Elastic Compute Cloud. AWS의 대표적인 서비스로, 독립된 가상의 컴퓨터를 임대해준다. 사용자가 아마존 머신 이미지(AMI)로 부팅하여 "인스턴스"라 불리는 가상 머신을 통해 원하는 서비스를 스케일링이 가능하게끔 제공한다. 자율적으로 서버의 실행 및 종료를 제어할 수 있으며 비용 역시 실행된 시간을 기준으로 지불되기에 "Elastic"이라는 단어가 붙는다. 
 
   > - ### **Elastic Beanstalk** <br>
-EB
+  >  > AWS Elastic Beanstalk는 Start-up의 시간과 돈을 절약할 수 있는 플랫폼입니다.
 
 
 ***
 참고
   - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
-  - https://blog.outsider.ne.kr/1197
+  - https://blog.outsider.ne.kr/1197 <br>
+  - https://goddaehee.tistory.com/179 <br> 
+  - 
