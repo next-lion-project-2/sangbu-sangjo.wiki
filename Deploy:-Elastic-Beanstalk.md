@@ -19,4 +19,5 @@ EB
 
 ***
 참고
-  - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 
+  - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
+  - https://blog.outsider.ne.kr/1197
