@@ -21,13 +21,19 @@
 ***
 
 
-## **2. EB(Elastic Beanstalk)를 쓰는 이유📝**
+## **2. EB(Elastic Beanstalk)📝**
 
   > - ### **Provisioning의 결정체** <br>
   >  > - 인스턴스(EC2) 및 OS 설치
   >  > - 웹어플리케이션 소프트웨어 구성
   >  > - 오토 스케일링 구성
   >  > - 로드 밸런서 구성
+  >  > - 업데이트 배포 및 버전 관리
+  >  > - 모니터링 관리 설정
+
+  > - ### **Beanstalk의 구성** <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;어플리케이션(Application) + 환경(Environment)으로 구성, 어플리케이션을 만들고 하위에 환경을 구성한다. 
+
 ***
 참고
   - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
@@ -35,4 +41,3 @@
   - https://goddaehee.tistory.com/179 <br> 
   - https://www.bespinglobal.com/introduction-aws-beanstalk/ <br>
   - https://yonguri.tistory.com/35 <br>
-  - 
