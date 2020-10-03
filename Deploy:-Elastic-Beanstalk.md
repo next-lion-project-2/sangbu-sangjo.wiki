@@ -1,4 +1,4 @@
-# nginx & PM2를 이용한 EC2 배포 <br>　　　　　&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vs Elastic Beanstalk
+# nginx & PM2를 이용한 EC2 배포 vs Elastic Beanstalk
 
 ## **1. 개념 정리🧹**
 
