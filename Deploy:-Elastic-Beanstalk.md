@@ -25,6 +25,7 @@
 
   > - ### **Provisioning의 결정체** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  >  > - 인스턴스(EC2) 및 OS 설치
 
 ***
 참고
