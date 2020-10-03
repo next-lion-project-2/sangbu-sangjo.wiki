@@ -17,10 +17,12 @@
   >  > AWS Elastic Beanstalk는 Start-up의 시간과 돈을 절약할 수 있는 플랫폼. <br> <br>
   >  > 코드를 업로드하기만 하면 Elastic Beanstalk가 용량 프로비저닝, 로드 밸런싱, 자동 크기 조정부터 시작하여 애플리케이션 상태 모니터링에 이르기까지 배포를 자동으로 처리합니다. 이 뿐만 아니라 애플리케이션을 실행하는 데 필요한 AWS 리소스를 완벽하게 제어할 수 있으며 언제든지 기본 리소스에 액세스할 수 있습니다. <br> <br>
   >  > 추가 비용 없이 애플리케이션을 저장 및 실행하는 데 필요한 AWS 리소스에 대해서만 요금을 지불하면 됩니다.
-
+<br>
 ## **2. EB(Elastic Beanstalk)를 쓰는 이유📝**
 
-  > 
+  > - ### **Provisioning의 결정체** <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 ***
 참고
   - https://velog.io/@ksso730/Nginx-Apache-%EB%B9%84%EA%B5%90 <br>
