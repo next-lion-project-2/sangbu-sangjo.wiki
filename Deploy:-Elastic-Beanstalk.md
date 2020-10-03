@@ -47,3 +47,6 @@
   - https://goddaehee.tistory.com/179 <br> 
   - https://www.bespinglobal.com/introduction-aws-beanstalk/ <br>
   - https://yonguri.tistory.com/35 <br>
+  - https://hy2on.tistory.com/111 <br>
+  - https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/create_deploy_nodejs_express.html <br>
+  - https://velog.io/@ausg/AWS-Beanstalk-%EB%A7%9B%EC%9E%88%EA%B2%8C-%EC%BD%94%EB%93%9C-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0 <br> 
